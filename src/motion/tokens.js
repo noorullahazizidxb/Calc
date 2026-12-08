@@ -34,6 +34,10 @@ export const keyVariants = {
 
 export const keyTap = { scale: 0.94 };
 
+// Footer product tiles: a small lift on hover, a lighter press than keypad keys.
+export const tileHover = { y: -2 };
+export const tileTap = { scale: 0.97 };
+
 // Brief dip used when a key is entered from the physical keyboard.
 export const keyEcho = {
   scale: [1, 0.94, 1],
