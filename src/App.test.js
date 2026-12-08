@@ -35,3 +35,10 @@ test('theme switcher pins and releases the colour scheme', () => {
   userEvent.click(screen.getByRole('button', { name: 'Match system theme' }));
   expect(document.documentElement).not.toHaveAttribute('data-theme');
 });
+
+test('renders the DevMinds footer below the calculator', () => {
+  render(<App />);
+  expect(screen.getByRole('contentinfo')).toContainElement(
+    screen.getByRole('heading', { level: 2, name: 'More from DevMinds' })
+  );
+});
